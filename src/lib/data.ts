@@ -98,23 +98,14 @@ export const projects = [
 			{ label: "gh", href: "https://github.com/sudo-adduser-jordan/evetools" },
 		],
 	},
-	{
-		title: "eveindustry",
-		description: "Industry management interface for EVE Online",
-		icon: "Box",
-		links: [
-			{ label: "gh", href: "https://github.com/sudo-adduser-jordan/eveindustry" },
-		],
-	},
 
 
 	{
-		title: "tripwire",
+		title: "ztripwire",
 		description: "Eve Online mapping tool",
 		icon: "Box",
 		links: [
-			{ label: "gh", href: "https://github.com/sudo-adduser-jordan/tripwire" },
-			{ label: "demo", href: "https://tripwire.gigalixirapp.com/" },
+			{ label: "gh", href: "https://github.com/sudo-adduser-jordan/ztripwire" },
 		],
 	},
 
