@@ -105,6 +105,7 @@ export const projects = [
 		description: "Eve Online mapping tool",
 		icon: "Box",
 		links: [
+			{ label: "demo", href: "https://ztripwire.gigalixirapp.com/" },
 			{ label: "gh", href: "https://github.com/sudo-adduser-jordan/ztripwire" },
 		],
 	},
